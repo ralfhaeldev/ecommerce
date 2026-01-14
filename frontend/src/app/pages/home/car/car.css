@@ -1,0 +1,32 @@
+@media (min-width: 1025px) {
+.h-custom {
+height: 100vh !important;
+}
+}
+
+.text-truncate-custom {
+ display: inline-block;     /* 🔸 o block según tu caso */
+  max-width: 250px;          /* 🔸 define el ancho disponible */
+  white-space: nowrap;       /* 🔸 evita que salte de línea */
+  overflow: hidden;          /* 🔸 oculta el exceso */
+  text-overflow: ellipsis;   /* 🔸 muestra los "..." */
+  vertical-align: middle;           
+}
+
+.card-icon {
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.card-icon:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.card-icon.selected {
+  border: 2px solid white;
+  border-radius: 8px;
+  opacity: 1;
+  transform: scale(1.1);
+}
